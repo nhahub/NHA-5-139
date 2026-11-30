@@ -1,0 +1,60 @@
+===== WHEAT metric=yield_idx (x100), weather sets=36, conditions per method=972
+method  LP_clim  LP_oracle  LP_svr  by_area  by_demand
+supply                                                
+0.50       51.4       51.6    51.4     49.3       49.3
+0.65       62.1       62.4    62.1     59.4       59.3
+0.80       72.6       73.2    72.7     69.6       69.3
+weakest zone (min_zone x100):
+method  LP_clim  LP_oracle  LP_svr  by_area  by_demand
+supply                                                
+0.50       43.4       43.8    43.1     47.6       44.0
+0.65       52.3       53.3    52.4     57.8       52.8
+0.80       63.4       64.6    63.3     68.1       62.0
+service days (%) :
+method  LP_clim  LP_oracle  LP_svr  by_area  by_demand
+supply                                                
+0.50       46.5       46.5    46.5     45.1       44.7
+0.65       54.7       54.9    54.7     51.9       52.0
+0.80       63.9       64.4    64.0     60.2       59.8
+LP (no ML) minus best simple rule, same tank: mean +2.59 pts; CI over 36 weather sets [+2.51,+2.67]; win 957 tie 15 loss 0 of 972
+   by supply: {0.5: 2.07, 0.65: 2.66, 0.8: 3.04} | by tank: {0: 0.54, 3: 1.51, 14: 5.73}
+LP + SVR minus best simple rule, same tank: mean +2.65 pts; CI over 36 weather sets [+2.59,+2.70]; win 964 tie 8 loss 0 of 972
+   by supply: {0.5: 2.09, 0.65: 2.71, 0.8: 3.13} | by tank: {0: 0.56, 3: 1.56, 14: 5.81}
+ML VALUE: LP+SVR minus LP+climatology: mean +0.05 pts; CI over 36 weather sets [+0.02,+0.09]; win 137 tie 826 loss 9 of 972
+   by supply: {0.5: 0.02, 0.65: 0.05, 0.8: 0.09} | by tank: {0: 0.02, 3: 0.06, 14: 0.08}
+perfect forecast minus SVR (room left for forecasting): mean +0.36 pts; CI over 36 weather sets [+0.33,+0.39]; win 745 tie 227 loss 0 of 972
+   by supply: {0.5: 0.21, 0.65: 0.35, 0.8: 0.52} | by tank: {0: 0.25, 3: 0.39, 14: 0.43}
+LP + SVR minus best simple rule at ANY tank size: mean +1.68 pts; CI over 36 weather sets [+1.60,+1.76]; win 964 tie 8 loss 0 of 972
+   by supply: {0.5: 1.5, 0.65: 1.71, 0.8: 1.84} | by tank: {0: 0.56, 3: 1.3, 14: 3.19}
+LP+SVR vs best simple, hard scarcity only (supply 50/65%): mean +2.40
+tank value (LP+SVR): C3-C0 +0.74, C14-C0 +2.63
+===== RICE metric=sat (x100), weather sets=36, conditions per method=972
+method  LP_clim  LP_oracle  LP_svr  by_area  by_demand
+supply                                                
+0.50       49.8       49.9    49.8     47.3       46.6
+0.65       61.8       61.9    61.8     59.4       58.5
+0.80       72.7       72.8    72.7     70.8       69.7
+weakest zone (min_zone x100):
+method  LP_clim  LP_oracle  LP_svr  by_area  by_demand
+supply                                                
+0.50       20.1       20.6    20.2     39.6       45.7
+0.65       31.9       32.5    32.0     50.1       57.8
+0.80       46.6       47.5    46.7     60.1       68.7
+service days (%) :
+method  LP_clim  LP_oracle  LP_svr  by_area  by_demand
+supply                                                
+0.50       41.2       41.1    41.2     12.3       11.8
+0.65       53.7       53.6    53.7     18.5       17.0
+0.80       64.2       64.3    64.3     32.6       24.9
+LP (no ML) minus best simple rule, same tank: mean +2.27 pts; CI over 36 weather sets [+2.18,+2.36]; win 972 tie 0 loss 0 of 972
+   by supply: {0.5: 2.5, 0.65: 2.4, 0.8: 1.92} | by tank: {0: 2.35, 3: 2.32, 14: 2.15}
+LP + SVR minus best simple rule, same tank: mean +2.31 pts; CI over 36 weather sets [+2.23,+2.40]; win 972 tie 0 loss 0 of 972
+   by supply: {0.5: 2.53, 0.65: 2.43, 0.8: 1.97} | by tank: {0: 2.36, 3: 2.35, 14: 2.22}
+ML VALUE: LP+SVR minus LP+climatology: mean +0.04 pts; CI over 36 weather sets [+0.02,+0.05]; win 45 tie 927 loss 0 of 972
+   by supply: {0.5: 0.02, 0.65: 0.04, 0.8: 0.05} | by tank: {0: 0.01, 3: 0.03, 14: 0.07}
+perfect forecast minus SVR (room left for forecasting): mean +0.05 pts; CI over 36 weather sets [+0.04,+0.06]; win 35 tie 937 loss 0 of 972
+   by supply: {0.5: 0.02, 0.65: 0.05, 0.8: 0.07} | by tank: {0: -0.01, 3: 0.05, 14: 0.11}
+LP + SVR minus best simple rule at ANY tank size: mean +0.59 pts; CI over 36 weather sets [+0.49,+0.70]; win 532 tie 115 loss 325 of 972
+   by supply: {0.5: 1.1, 0.65: 0.62, 0.8: 0.06} | by tank: {0: -0.62, 3: 0.17, 14: 2.22}
+LP+SVR vs best simple, hard scarcity only (supply 50/65%): mean +2.48
+tank value (LP+SVR): C3-C0 +0.79, C14-C0 +2.85
