@@ -13,4 +13,4 @@ WATER OS uses Machine Learning, Optimization, and Simulation to support irrigati
 
 ## Study Area
 Kafr El-Sheikh, Egypt
- Copy
+ 
